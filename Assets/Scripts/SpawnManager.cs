@@ -19,7 +19,7 @@ public class SpawnManager : MonoBehaviour
    // Update is called once per frame
    void SpawnObstacle()
    {
-       if (!GameManager.Instance.gameOver)
+    if (!GameManager.Instance.gameOver)
        {
            Instantiate(obstaclePrefab, spawnPos, obstaclePrefab.transform.rotation);
            if (GameManager.Instance.gameOver)
