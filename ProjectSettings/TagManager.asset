@@ -9,6 +9,7 @@ TagManager:
   - Collectible
   - Powerup
   - Background
+  - Plane
   layers:
   - Default
   - TransparentFX

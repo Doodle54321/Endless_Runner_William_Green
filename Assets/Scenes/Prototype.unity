@@ -246,10 +246,9 @@ GameObject:
   - component: {fileID: 169741754}
   - component: {fileID: 169741758}
   - component: {fileID: 169741759}
-  - component: {fileID: 169741760}
   m_Layer: 0
   m_Name: Plane
-  m_TagString: Background
+  m_TagString: Plane
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -341,13 +340,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 169741753}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.004886574, y: -0.6779352, z: 0.7350916, w: -0.004506561}
-  m_LocalPosition: {x: 11.7, y: -6.15, z: -4.25}
+  m_LocalRotation: {x: -0.0004905716, y: -0.67794997, z: 0.7351078, w: -0.0004523656}
+  m_LocalPosition: {x: 11.7, y: -6.75, z: -5.59}
   m_LocalScale: {x: 3.6417851, y: 3.6417851, z: 1.4429631}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 94.632996, y: -180.762, z: 0}
+  m_LocalEulerAnglesHint: {x: 94.632996, y: -180.077, z: 0}
 --- !u!114 &169741758
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -357,57 +356,26 @@ MonoBehaviour:
   m_GameObject: {fileID: 169741753}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a23f85bdc1be4ed7aeed19a09ebdd90, type: 3}
+  m_Script: {fileID: 11500000, guid: f9216e54b3a714bb3905c0c4b427b563, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoveLeft
---- !u!54 &169741759
-Rigidbody:
+  m_EditorClassIdentifier: Assembly-CSharp::PlaneMovement
+--- !u!114 &169741759
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 169741753}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 0
---- !u!65 &169741760
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 169741753}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 9.999998, y: 0.000000053921333, z: 10}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6f49c1c6b3c549daa4238675ae7469a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EndlessPlane
+  moveSpeed: 10.02
+  planeWidth: 30.4
+  planePrefab: {fileID: 169741753}
+  spawnTriggerX: 0
+  despawnX: -30.4
 --- !u!1 &170076733
 GameObject:
   m_ObjectHideFlags: 0
@@ -623,7 +591,7 @@ Transform:
   m_GameObject: {fileID: 534669902}
   serializedVersion: 2
   m_LocalRotation: {x: 0.011691346, y: 0.0029665544, z: -0.000012092873, w: -0.9999273}
-  m_LocalPosition: {x: 6.022316, y: 1.54, z: -23.89}
+  m_LocalPosition: {x: 5.34, y: 0.29, z: -20.42}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
